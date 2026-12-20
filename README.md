@@ -1,5 +1,5 @@
 # Burkardt Fortran 90 codes
-John Burkardt's Fortran 90 codes and documentation, uploaded with his permission. The licenses are in the codes. Most use the MIT license, and others use the GPL or LGPL. Here is a partial list by category.
+John Burkardt's Fortran 90 codes and documentation, uploaded with his permission. The licenses are in the codes. Most use the MIT license, and others use the GPL or LGPL. Go [here](https://github.com/Beliavsky/Burkardt-Fortran-90-codes-changes) to see a list of corrections. They have not been incorporated here, since this site archives his original codes.Here is a partial list by category.
 
 * [Calendrical Calculations](#calendrical-calculations)
 * [Cluster Analysis](#cluster-analysis)
